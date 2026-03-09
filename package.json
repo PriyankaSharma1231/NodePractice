@@ -1,0 +1,23 @@
+{
+  "name": "prac",
+  "version": "1.0.0",
+  "description": "For practice purpose",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PriyankaSharma1231/NodePractice.git"
+  },
+  "keywords": [
+    "Priyanka"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PriyankaSharma1231/NodePractice/issues"
+  },
+  "homepage": "https://github.com/PriyankaSharma1231/NodePractice#readme"
+}
